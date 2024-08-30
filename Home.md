@@ -14,6 +14,6 @@ Ideal for automating report distribution, such as sending test results or data s
 2. HTML and Excel Generation: Creates an HTML table and Excel file from the data.
 3. Email Sending: Configures and sends the email with the HTML table in the body and the Excel file as an attachment.
 
-
+# Conculusion
 
 This project streamlines the process of sending formatted reports via email. By automating the generation of HTML tables and Excel files from JSON data, it reduces the manual effort required to prepare and distribute data-driven content. It’s a valuable tool for developers and teams looking to automate their reporting workflows.
